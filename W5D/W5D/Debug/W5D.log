@@ -1,0 +1,4 @@
+﻿  Source.cpp
+D:\演算法\W5D\W5D\Source.cpp(48,27): warning C4018: '<': signed/unsigned 不相符
+D:\演算法\W5D\W5D\Source.cpp(106,27): warning C4018: '<': signed/unsigned 不相符
+  W5D.vcxproj -> D:\演算法\W5D\Debug\W5D.exe

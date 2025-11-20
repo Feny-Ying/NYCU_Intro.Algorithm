@@ -1,0 +1,4 @@
+﻿  Source.cpp
+C:\Users\虹巧\source\repos\W5A\W5A\Source.cpp(46,12): warning C4244: '引數': 將 'time_t' 轉換為 'unsigned int'，由於類型不同，可能導致資料遺失
+C:\Users\虹巧\source\repos\W5A\W5A\Source.cpp(56): warning C4715: 'quick_select': 不是所有控制路徑都傳回值
+  W5A.vcxproj -> C:\Users\虹巧\source\repos\W5A\Debug\W5A.exe

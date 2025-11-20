@@ -1,0 +1,4 @@
+﻿  Source.cpp
+D:\演算法\algW1B1\algW1B1\Source.cpp(212,30): warning C4018: '<': signed/unsigned 不相符
+D:\演算法\algW1B1\algW1B1\Source.cpp(218,19): warning C4018: '<': signed/unsigned 不相符
+  algW1B1.vcxproj -> D:\演算法\algW1B1\Debug\algW1B1.exe

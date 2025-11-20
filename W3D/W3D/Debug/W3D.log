@@ -1,0 +1,4 @@
+﻿  Source.cpp
+D:\演算法\W3D\W3D\Source.cpp(23,20): warning C4018: '<=': signed/unsigned 不相符
+D:\演算法\W3D\W3D\Source.cpp(29,20): warning C4018: '<=': signed/unsigned 不相符
+  W3D.vcxproj -> D:\演算法\W3D\Debug\W3D.exe
